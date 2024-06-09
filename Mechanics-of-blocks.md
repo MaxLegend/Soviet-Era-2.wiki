@@ -89,7 +89,7 @@ When an arrow-type entity is hit, it is a flying entity. When hit by a window, i
 ![](https://i.ibb.co/ftw0x3Z/2023-03-14-00-39-41.png)
 ![](https://i.ibb.co/hRZ7B9y/2023-03-14-00-40-11.png)
 
-## Perimeter protection systems
+### Perimeter protection systems
 ### Barbed wire
 The mod has several blocks available that really have useful functionality in the form of the possibility of constructing security systems from them.
 The simplest ones are two types of barbed wire, egoza and ordinary. Upon contact with it, the player gets stuck in the same way as in a spider's web, but still takes damage.
