@@ -2,4 +2,4 @@
 
 ## Exploration, Analysis, Recycling, Remediation
 
-![](https://i.ibb.co/yRkJMDn/poster.png)
+![](https://i.ibb.co/JQHy3Qn/poster.jpg)
