@@ -1,6 +1,5 @@
-## **Wiki Soviet Era 2**
-***
-## Exploration, Analysis, Recycling, Remediation
-***
+# **Wiki Soviet Era 2**
 
-![](https://i.ibb.co/rtpJLgG/poster.png)
+## Exploration, Analysis, Recycling, Remediation
+
+![](https://i.ibb.co/yRkJMDn/poster.png)
